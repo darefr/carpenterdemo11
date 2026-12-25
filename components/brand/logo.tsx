@@ -20,7 +20,7 @@ export function Logo({ tone = 'auto', size = 'md', className, asLink = true }: L
   const color =
     tone === 'light' ? 'text-ivory' : tone === 'dark' ? 'text-walnut' : 'text-foreground'
   const content = (
-    <span className={cn('flex items-center gap-3', color, className)}>
+    <span className={cn('flex items-center gap-3', color, !asLink && className)}>
       <Image
         src="/assets/brand/monogram-tile.png"
         alt=""
@@ -38,7 +38,7 @@ export function Logo({ tone = 'auto', size = 'md', className, asLink = true }: L
   )
   if (!asLink) return content
   return (
-    <Link href="/" aria-label="Sajan Interior Design — home" className="inline-flex">
+    <Link href="/" aria-label="Sajan Interior Design — home" className={cn('inline-flex', className)}>
       {content}
     </Link>
   )

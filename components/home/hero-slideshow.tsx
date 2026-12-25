@@ -109,26 +109,27 @@ export function HeroSlideshow() {
           )
         })}
         <div aria-hidden className="absolute inset-0 bg-walnut/55 lg:bg-walnut/15" />
+        <div aria-hidden className="absolute inset-x-0 top-0 hidden h-36 bg-gradient-to-b from-walnut/80 to-transparent lg:block" />
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-walnut via-walnut/70 to-transparent lg:hidden" />
       </div>
 
-      <div className="shell relative flex min-h-[100svh] flex-col justify-end pt-28 pb-24 sm:pb-28 lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:max-w-none lg:justify-between lg:py-0 lg:pt-36 lg:pb-14 lg:pr-12 xl:pl-14">
+      <div className="shell relative flex min-h-[100svh] flex-col justify-end pt-28 pb-24 sm:pb-28 lg:col-span-5 lg:col-start-1 lg:row-start-1 lg:max-w-none lg:justify-between lg:py-0 lg:pt-36 lg:pr-12 lg:pb-14 lg:pl-[calc(max(0px,(100vw-88rem)/2)+clamp(1.25rem,0.6rem+3vw,3.5rem))]">
         <div className="hidden lg:block" aria-hidden />
 
         <div className="reveal">
           <p className="eyebrow text-bronze">Interiors · Woodwork · Lighting</p>
-          <h1 className="text-display mt-5 text-balance text-ivory">
+          <h1 className="type-display mt-5 text-balance text-ivory">
             <span className="block">Spaces That Inspire.</span>
             <span className="block italic text-beige">Craftsmanship That Lasts.</span>
           </h1>
           <p className="mt-5 max-w-md text-pretty text-ivory/80 sm:mt-6">
             Thoughtfully designed interiors and beautifully crafted woodwork, created around your vision.
           </p>
-          <div className="mt-7 flex flex-wrap gap-3 sm:mt-9">
-            <CtaLink href="/projects" variant="bronze">
+          <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:flex-wrap sm:mt-9">
+            <CtaLink href="/projects" variant="bronze" className="w-full min-[420px]:w-auto">
               Explore Our Projects
             </CtaLink>
-            <CtaLink href="/contact" variant="outline-light" arrow={false}>
+            <CtaLink href="/contact" variant="outline-light" arrow={false} className="w-full min-[420px]:w-auto">
               Start Your Project
             </CtaLink>
           </div>
@@ -136,7 +137,7 @@ export function HeroSlideshow() {
 
         <div className="mt-10 flex items-end justify-between gap-6 border-t border-ivory/15 pt-5 lg:mt-12">
           <div className="min-w-0" aria-live={autoplay ? 'off' : 'polite'}>
-            <p className="eyebrow text-ivory/60">
+            <p className="eyebrow truncate tracking-[0.16em] whitespace-nowrap text-ivory/60 sm:tracking-[0.24em]">
               <span className="text-ivory">{String(index + 1).padStart(2, '0')}</span>
               {` / ${String(count).padStart(2, '0')} · ${current.category}`}
             </p>

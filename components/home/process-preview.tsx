@@ -10,7 +10,7 @@ export function ProcessPreview() {
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <p className="eyebrow text-bronze">How It Works</p>
-            <h2 className="text-h2 mt-4 text-balance text-ivory">From first conversation to final light switch.</h2>
+            <h2 className="type-h2 mt-4 text-balance text-ivory">From first conversation to final light switch.</h2>
           </div>
           <CtaLink href="/process" variant="outline-light">
             See the Full Process

@@ -13,8 +13,8 @@ export const site = {
 
 /*
  * Contact numbers are taken from the studio's own walkthrough videos
- * ("Nepal Co." / "India co."). Confirm with the client which one is on WhatsApp,
- * and add email, address and social profiles here once verified.
+ * ("Nepal Co." / "India co."). The Nepal number resolves to the studio's WhatsApp
+ * account. Add email, address and social profiles here once the client confirms them.
  */
 export const contact = {
   phones: [

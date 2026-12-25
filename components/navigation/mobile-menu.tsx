@@ -97,7 +97,7 @@ export function MobileMenu({ open, onClose, pathname }: { open: boolean; onClose
           </ul>
         </nav>
 
-        <section aria-labelledby="mobile-account-heading" className="bg-ink/60 dark:bg-ink">
+        <section aria-labelledby="mobile-account-heading" className="border-t border-bronze/30 bg-charcoal/40">
           <div className="shell py-8">
             <div className="flex items-center justify-between">
               <h2 id="mobile-account-heading" className="eyebrow text-bronze">

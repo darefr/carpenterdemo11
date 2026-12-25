@@ -35,7 +35,7 @@ export default async function GalleryPage({ searchParams }: { searchParams: Prom
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="eyebrow text-bronze">Video</p>
-              <h2 id="video-gallery" className="text-h2 mt-4 text-ivory">
+              <h2 id="video-gallery" className="type-h2 mt-4 text-ivory">
                 Site walkthroughs
               </h2>
             </div>

@@ -33,7 +33,7 @@ export default function ProcessPage() {
                   <span aria-hidden className="absolute top-2 -left-[5px] size-[9px] rounded-full bg-bronze lg:hidden" />
                   <span className="font-serif text-[2.75rem] leading-none text-bronze lg:col-span-2 lg:text-[4rem]">{String(i + 1).padStart(2, '0')}</span>
                   <div className="lg:col-span-5">
-                    <h2 className="text-h3">{step.title}</h2>
+                    <h2 className="type-h3">{step.title}</h2>
                     <p className="mt-3 max-w-lg text-pretty text-muted-foreground">{step.body}</p>
                   </div>
                   {photo && (

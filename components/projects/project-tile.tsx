@@ -30,12 +30,12 @@ export function ProjectTile({ project, aspect = 'aspect-[4/5]', sizes, className
             {project.category}
           </span>
         </div>
-        <div className="mt-4 flex items-start justify-between gap-4">
+        <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
           <div>
-            <h3 className="text-h3 text-foreground">{project.title}</h3>
+            <h3 className="type-h3 text-foreground">{project.title}</h3>
             {showSummary && <p className="mt-2 max-w-md text-[0.9375rem] text-pretty text-muted-foreground">{project.summary}</p>}
           </div>
-          <span className="eyebrow mt-2 shrink-0 text-foreground underline-offset-4 group-hover:underline">View Project</span>
+          <span className="eyebrow shrink-0 text-foreground underline underline-offset-4 sm:mt-2 sm:no-underline sm:group-hover:underline">View Project</span>
         </div>
       </Link>
     </article>

@@ -67,7 +67,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
           </aside>
 
           <div className="lg:order-1 lg:col-span-7">
-            <h2 className="text-h3">Project enquiry</h2>
+            <h2 className="type-h3">Project enquiry</h2>
             <p className="mt-2 mb-8 text-[0.9375rem] text-muted-foreground">Fields marked * are required.</p>
             <div className="relative">
               <ContactForm defaultService={service} />

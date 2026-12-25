@@ -53,7 +53,7 @@ export default function AboutPage() {
         <div className="shell grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <p className="eyebrow text-muted-foreground">Our Philosophy</p>
-            <h2 className="text-h2 mt-4 text-balance">Listen first. Then make it well.</h2>
+            <h2 className="type-h2 mt-4 text-balance">Listen first. Then make it well.</h2>
           </div>
           <div className="flex flex-col gap-5 text-pretty text-muted-foreground lg:col-span-6 lg:col-start-7">
             <p>
@@ -77,7 +77,7 @@ export default function AboutPage() {
           <div className="mt-10 grid gap-10 md:grid-cols-3 md:gap-8">
             {values.map((v) => (
               <div key={v.title} className="border-t border-foreground pt-6">
-                <h3 className="text-h3">{v.title}</h3>
+                <h3 className="type-h3">{v.title}</h3>
                 <p className="mt-3 text-pretty text-muted-foreground">{v.body}</p>
               </div>
             ))}

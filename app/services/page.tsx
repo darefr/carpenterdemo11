@@ -40,7 +40,7 @@ export default function ServicesPage() {
               </div>
               <div className={cn('md:col-span-6', i % 2 === 1 ? 'md:order-1 md:col-start-1' : 'md:col-start-7')}>
                 <p className="eyebrow text-muted-foreground">{s.category}</p>
-                <h2 id={`${s.slug}-title`} className="text-h2 mt-3 text-balance">
+                <h2 id={`${s.slug}-title`} className="type-h2 mt-3 text-balance">
                   {s.title}
                 </h2>
                 <p className="mt-5 max-w-lg text-pretty text-muted-foreground">{s.short}</p>

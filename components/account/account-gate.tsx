@@ -45,7 +45,7 @@ export function AccountGate({ current, title, willShow }: Props) {
       <div className="lg:col-span-8 lg:col-start-5">
         <div className="border border-border bg-card p-6 sm:p-10">
           <Lock aria-hidden className="size-6 text-charcoal dark:text-bronze" strokeWidth={1.5} />
-          <h2 className="text-h3 mt-5">Sign in to view {title.toLowerCase()}</h2>
+          <h2 className="type-h3 mt-5">Sign in to view {title.toLowerCase()}</h2>
           <p className="mt-3 max-w-lg text-pretty text-muted-foreground">
             This page is private. Customer accounts are being prepared and are not open for sign-in yet, so no personal information is
             stored or shown here.

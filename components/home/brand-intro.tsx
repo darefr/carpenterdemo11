@@ -8,7 +8,7 @@ export function BrandIntro() {
       <div className="shell grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5">
           <p className="eyebrow text-muted-foreground">The Studio</p>
-          <h2 className="text-h2 mt-4 text-balance">
+          <h2 className="type-h2 mt-4 text-balance">
             Rooms that are <em className="text-charcoal dark:text-bronze">made</em>, not assembled.
           </h2>
           <div className="mt-6 flex flex-col gap-4 text-pretty text-muted-foreground">

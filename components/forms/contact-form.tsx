@@ -105,7 +105,7 @@ export function ContactForm({ defaultService = '' }: { defaultService?: string }
     return (
       <div className="border border-border bg-card p-6 sm:p-10" role="status">
         <CheckCircle2 aria-hidden className="size-8 text-charcoal dark:text-bronze" strokeWidth={1.5} />
-        <h2 className="text-h3 mt-5">Your enquiry is ready in WhatsApp.</h2>
+        <h2 className="type-h3 mt-5">Your enquiry is ready in WhatsApp.</h2>
         <p className="mt-3 max-w-lg text-pretty text-muted-foreground">
           We opened WhatsApp with your details filled in. Press <strong className="font-medium text-foreground">send</strong> there to
           deliver it{fileName ? ', and attach your reference image in the same chat' : ''}. Nothing is sent until you do.

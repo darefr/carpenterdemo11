@@ -37,7 +37,7 @@ export function ServicesIndex() {
                     style={{ objectPosition: s.photo.position }}
                   />
                 </span>
-                <span className="text-h3 self-end text-foreground lg:col-span-4 lg:self-center">{s.title}</span>
+                <span className="type-h3 self-end text-foreground lg:col-span-4 lg:self-center">{s.title}</span>
                 <span className="self-start text-[0.9375rem] text-pretty text-muted-foreground lg:col-span-5 lg:self-center">{s.short}</span>
                 <span className="hidden items-center justify-end lg:col-span-1 lg:flex">
                   <span className="sr-only">Explore {s.title}</span>

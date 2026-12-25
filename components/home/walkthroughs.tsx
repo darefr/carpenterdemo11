@@ -8,7 +8,7 @@ export function Walkthroughs() {
       <div className="shell grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5">
           <p className="eyebrow text-bronze">Craftsmanship, In Motion</p>
-          <h2 className="text-h2 mt-4 text-balance text-ivory">Walk through the finished rooms.</h2>
+          <h2 className="type-h2 mt-4 text-balance text-ivory">Walk through the finished rooms.</h2>
           <p className="mt-6 max-w-md text-pretty text-ivory/75">
             Photographs flatter. Video tells the truth — how light moves across a fluted counter, how a slatted ceiling meets
             the wall. These walkthroughs were filmed on completed sites.

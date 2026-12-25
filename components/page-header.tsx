@@ -42,7 +42,7 @@ export function PageHeader({ eyebrow, title, intro, crumbs, className, children 
         )}
         <div className="reveal max-w-3xl">
           <p className="eyebrow text-muted-foreground">{eyebrow}</p>
-          <h1 className="text-h1 mt-4 text-balance">{title}</h1>
+          <h1 className="type-h1 mt-4 text-balance">{title}</h1>
           {intro && <p className="mt-6 max-w-2xl text-pretty text-muted-foreground">{intro}</p>}
         </div>
         {children}

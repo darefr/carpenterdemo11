@@ -16,7 +16,7 @@ export function GalleryPreview() {
       <div className="shell flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
         <div className="max-w-xl">
           <p className="eyebrow text-muted-foreground">Gallery</p>
-          <h2 className="text-h2 mt-4 text-balance">A closer look at the finishes.</h2>
+          <h2 className="type-h2 mt-4 text-balance">A closer look at the finishes.</h2>
         </div>
         <CtaLink href="/gallery" variant="solid">
           View Full Gallery
