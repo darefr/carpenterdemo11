@@ -1,0 +1,197 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), 'Playfair Display', ui-serif, Georgia, serif;
+
+  --color-walnut: var(--walnut);
+  --color-bronze: var(--bronze);
+  --color-ivory: var(--ivory);
+  --color-beige: var(--beige);
+  --color-charcoal: var(--charcoal);
+  --color-ink: var(--ink);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+:root {
+  color-scheme: light;
+  --walnut: #28221d;
+  --bronze: #b69a76;
+  --ivory: #ede5d8;
+  --beige: #c7b69d;
+  --charcoal: #51473d;
+  --ink: #28221d;
+
+  --background: #f8f6f1;
+  --foreground: #28221d;
+  --card: #ede5d8;
+  --card-foreground: #28221d;
+  --popover: #f8f6f1;
+  --popover-foreground: #28221d;
+  --primary: #28221d;
+  --primary-foreground: #f8f6f1;
+  --secondary: #ede5d8;
+  --secondary-foreground: #28221d;
+  --muted: #ede5d8;
+  --muted-foreground: #51473d;
+  --accent: #b69a76;
+  --accent-foreground: #28221d;
+  --destructive: #9b3b2e;
+  --border: #d9ccb8;
+  --input: #c7b69d;
+  --ring: #b69a76;
+  --radius: 0.125rem;
+}
+
+.dark {
+  color-scheme: dark;
+  --ink: #1d1915;
+  --background: #28221d;
+  --foreground: #ede5d8;
+  --card: #322a24;
+  --card-foreground: #ede5d8;
+  --popover: #28221d;
+  --popover-foreground: #ede5d8;
+  --primary: #ede5d8;
+  --primary-foreground: #28221d;
+  --secondary: #322a24;
+  --secondary-foreground: #ede5d8;
+  --muted: #322a24;
+  --muted-foreground: #c7b69d;
+  --accent: #b69a76;
+  --accent-foreground: #28221d;
+  --destructive: #e08a7a;
+  --border: #463c33;
+  --input: #51473d;
+  --ring: #b69a76;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-size: clamp(0.9375rem, 0.89rem + 0.2vw, 1.0625rem);
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+  :focus-visible {
+    outline: 2px solid var(--bronze);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--bronze);
+    color: var(--walnut);
+  }
+}
+
+/* Fluid type scale tuned for 360–500px phones up to wide desktops. */
+@utility text-display {
+  font-family: var(--font-serif);
+  font-size: clamp(2.625rem, 1.55rem + 4.8vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.015em;
+  font-weight: 400;
+}
+@utility text-h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 1.5rem + 3.4vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+@utility text-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.875rem, 1.35rem + 2.4vw, 3.125rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+@utility text-h3 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.375rem, 1.15rem + 0.9vw, 1.875rem);
+  line-height: 1.2;
+  font-weight: 400;
+}
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+@utility section-y {
+  padding-block: clamp(4rem, 2.5rem + 6vw, 8rem);
+}
+@utility shell {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 88rem;
+  padding-inline: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@utility reveal {
+  animation: reveal-up 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes slide-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
